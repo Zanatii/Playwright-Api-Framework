@@ -57,7 +57,7 @@ test("Create and Delete Article", async ({ api }) => {
   api
     .url("https://conduit-api.bondaracademy.com/api")
     .path(`/articles/${slugId}`);
-  await api.deleteRequest(204);
+  await api.deleteRequest(201);
 
   const articleResponse2 = await api
     .url("https://conduit-api.bondaracademy.com/api")
@@ -133,3 +133,5 @@ test("Create, Update and Delete Article", async ({ api }) => {
     updateArticleResponse.article.title
   );
 });
+
+
